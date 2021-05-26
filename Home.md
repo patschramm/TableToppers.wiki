@@ -1,0 +1,10 @@
+Welcome to the TableToppers wiki!
+TableToppers is a clone of the popular restaurant review website Yelp. It aims to provide users with the ability to read and write reviews of game and hobby stores they've visited.
+
+
+***
+
+## Design Documents
+* MVP Checklist
+* Schema
+* Sample State
