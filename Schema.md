@@ -26,8 +26,8 @@
 | `zip_code` | integer | not null |
 | `phone` | string | not null |
 | `website` | string |  |
-| `opening` | datetime | not null |
-| `closing` | datetime | not null |
+| `opening` | integer | not null |
+| `closing` | integer | not null |
 | `price_range` | string | not null |
 | `category_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
