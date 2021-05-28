@@ -39,7 +39,7 @@
 -   business has many reviews
 -   business has many categories
 -   index on `name`, `unique: true`
--   index on `category_id`, points to `categories` table
+-   index on `category_id`, `foreign key` points to `categories` table
 
 `reviews`
 -------------------------------------------------------------------------
@@ -56,8 +56,8 @@
 
 -   review belongs to a user
 -   review belongs to a business
--   index on `user_id`, points to `users` table
--   index on `business_id`, points to `businesses` table
+-   index on `user_id`, `foreign key` points to `users` table
+-   index on `business_id`, `foreign key` points to `businesses` table
 
 `categories`
 -------------------------------------------------------------------------------
@@ -71,4 +71,4 @@
 | `updated_at` | datetime | not null |
 
 -   category has many businesses
--   index on `business_id`, points to `businesses` table
+-   index on `business_id`, `foreign key` points to `businesses` table
