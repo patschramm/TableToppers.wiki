@@ -12,6 +12,9 @@
 | `updated_at` | datetime | not null |
 
 -   user has many reviews
+-   index on `username`, `unique: true`
+-   index on `email`, `unique: true`
+-   index on `session_token`, `unique: true`
 
 `businesses`
 -------------------------------------------------------------------------------
@@ -35,6 +38,8 @@
 
 -   business has many reviews
 -   business has many categories
+-   index on `name`, `unique: true`
+-   index on `category_id`, points to `categories` table
 
 `reviews`
 -------------------------------------------------------------------------
@@ -51,6 +56,8 @@
 
 -   review belongs to a user
 -   review belongs to a business
+-   index on `user_id`, points to `users` table
+-   index on `business_id`, points to `businesses` table
 
 `categories`
 -------------------------------------------------------------------------------
@@ -64,3 +71,4 @@
 | `updated_at` | datetime | not null |
 
 -   category has many businesses
+-   index on `business_id`, points to `businesses` table
