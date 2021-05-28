@@ -7,14 +7,14 @@
                 fName: "Ron",
                 lName: "Swanson",
                 zipCode: 97070,
-                reviews: [1, 3]
+                reviewsId: [1, 3]
             },
             2: {
                 id: 2,
                 fName: "Philbert",
                 lName: "McNeckbeard",
                 zipCode: 95014,
-                reviews: 2
+                reviewsId: 2
             }
          },
 	 businesses: {
@@ -30,7 +30,7 @@
                 phoneNum: 5036101208,
                 website: "www.glimpsesofwonder.com",
                 priceRange: "$",
-                reviews: [1, 3],
+                reviewsId: [1, 3],
                 categories: [1, 2, 3]
             },
             47: {
@@ -45,7 +45,7 @@
                 phoneNum: 9713129566,
                 website: "www.versusboardgames.com",
                 priceRange: "$$",
-                reviews: 2,
+                reviewsId: 2,
                 categories: [1, 2]
             }
          },
