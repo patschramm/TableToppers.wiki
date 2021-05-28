@@ -8,3 +8,4 @@ TableToppers is a clone of the popular restaurant review website Yelp. It aims t
 * [MVP Checklist](https://github.com/patschramm/TableToppers/wiki/MVP-List)
 * [Schema](https://github.com/patschramm/TableToppers/wiki/Schema)
 * [Sample State](https://github.com/patschramm/TableToppers/wiki/Sample-State)
+* [Backend Routes](https://github.com/patschramm/TableToppers/wiki/Backend-Routes)
