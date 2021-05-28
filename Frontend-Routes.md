@@ -4,21 +4,22 @@
     -   `SessionForm`
 -   `/signup`
     -   `SessionForm`
+-   `/users/:id`
+    -    `UserShow`
+        -    `ReviewIndex`
+            -    `ReviewIndexItem`
 -   `/index`
     -   `BusinessesIndex`
         -   `Map`
         -   `BusinessesIndexItem`
 -   `/businesses/:id`
     -   `BusinessComponent`
-        -   `LocationHours`
-            -   `Map`
-            -   `Hours`
+        -   `Map`
+        -   `Details`
         -   `Photos`
         -   `ReviewsIndex`
             -   `ReviewsIndexItem`
 -   `/reviews/new`
     -   `ReviewForm`
--   `/reviews/:id`
-    -   `ReviewShow`
 -   `/reviews/:id/edit`
     -   `ReviewForm`
