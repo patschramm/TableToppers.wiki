@@ -1,1 +1,24 @@
-placeholder text
+-   `/`
+    -   `Homepage`
+-   `/login`
+    -   `SessionForm`
+-   `/signup`
+    -   `SessionForm`
+-   `/index`
+    -   `BusinessesIndex`
+        -   `Map`
+        -   `BusinessesIndexItem`
+-   `/businesses/:id`
+    -   `BusinessComponent`
+        -   `LocationHours`
+            -   `Map`
+            -   `Hours`
+        -   `Photos`
+        -   `ReviewsIndex`
+            -   `ReviewsIndexItem`
+-   `/reviews/new`
+    -   `ReviewForm`
+-   `/reviews/:id`
+    -   `ReviewShow`
+-   `/reviews/:id/edit`
+    -   `ReviewForm`
