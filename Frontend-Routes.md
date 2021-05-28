@@ -6,14 +6,14 @@
     - `SessionForm`
 - `/users/:id`
     - `UserShow`
-        - `ReviewIndex`
-            - `ReviewIndexItem`
+        - `ReviewsIndex`
+            - `ReviewsIndexItem`
 - `/index`
     - `BusinessesIndex`
         - `Map`
         - `BusinessesIndexItem`
 - `/businesses/:id`
-    - `BusinessComponent`
+    - `BusinessShow`
         - `Map`
         - `Details`
         - `Photos`
