@@ -70,3 +70,17 @@
 
 -   category has many businesses
 -   index on `business_id`, `foreign key` points to `businesses` table
+
+`business_categories`
+---------------------
+
+| Column Name | DataType | Info |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `category_id` | integer | not null, indexed, foreign key |
+| `business_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+-   join table belongs to a business
+-   join table belongs to a category
