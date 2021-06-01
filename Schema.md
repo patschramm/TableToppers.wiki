@@ -32,7 +32,6 @@
 | `opening` | integer | not null |
 | `closing` | integer | not null |
 | `price_range` | string | not null |
-| `category_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -66,7 +65,6 @@
 | :-- | :-: | :-- |
 | `id` | integer | not null, primary key |
 | `name` | string | not null, unique |
-| `business_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
