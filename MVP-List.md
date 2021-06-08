@@ -16,7 +16,6 @@ TableToppers is a clone of the popular restaurant review website Yelp. It aims t
 
 -   shows the business info, like pictures, address, hours of operation, phone number, etc.
 -   shows the average rating, and rating and reviews from other users
--   users can create, edit, and update businesses
 
 ### 5\. Reviews/Ratings (2 Days)
 
